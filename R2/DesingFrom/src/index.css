@@ -1,0 +1,26 @@
+ul{
+  width: 100%;
+  background-color: red;
+  padding: 10px;
+
+}
+ul li{
+  display: inline-block;
+  padding: 10px;
+
+}
+ul li a{
+  text-decoration: none;
+  color: white;
+   justify-content: space-between;
+}
+input{
+  width: 400px;
+  height: 40px;
+  border-radius: 5px;
+
+}
+.first{
+  display: inline;
+  justify-content: space-between;
+}
